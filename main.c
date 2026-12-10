@@ -22,6 +22,6 @@ int main() {
   else {
     tien = 50LL * 1678 + 50LL * 1734 + 100LL * 2014 + 200LL * 2536 + 300LL * 2834 +(k-400) * 2927;
   }
-  printf("%lld/n", tien);
+  printf("%lld\n", tien);
   return 0;
 }
