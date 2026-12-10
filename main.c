@@ -2,7 +2,7 @@
 
 int main() {
   double d, tien;
-  scanf("%nf", &d);
+  scanf("%lf", &d);
   if (d<=1){
     tien= d*15000;
   }
