@@ -4,7 +4,7 @@ int main() {
   double d, tien;
   scanf("%nf", &d);
   if (d<=1){
-    tien= d*15000
+    tien= d*15000;
   }
   else if (d<=5){
     tien= d*15000+ (d-1)*13000;
