@@ -3,7 +3,7 @@
 int main() {
   int k;
   long long tien = 0;
-  scanf(%d, &k);
+  scanf("%d", &k);
   if(k<=50){
     tien = 1LL * k * 1678;
   }
@@ -16,7 +16,7 @@ int main() {
   else if(k<=300){
     tien = 50LL * 1678 + 50LL * 1734 + 100LL * 2014 + (k-200) * 2536LL;
   }
-  else if (k<=400{
+  else if (k<=400){
     tien = 50LL * 1678 + 50LL * 1734 + 100LL * 2014 + 200LL * 2536 + (k-300) * 2834;
   }
   else {
