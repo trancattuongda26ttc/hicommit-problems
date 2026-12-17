@@ -12,7 +12,7 @@ int main() {
     printf("EXCELLENT");
   }
   else if(gpa >= 8 || min>=7.0){
-  printf("EXCELLENT")}
+  printf("EXCELLENT");}
   else if(gpa>=6.5|| min>=5.0){
     printf("GOOD");
   }
